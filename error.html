@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>404 | Page Not Found</title>
+  <link rel="stylesheet" href="error.css">
+</head>
+<body>
+
+<section class="error">
+  <div class="error-content">
+    <h1>404</h1>
+    <h2>Oops! Page Not Found</h2>
+    <p>
+      The page you're looking for doesn't exist.
+      Let's get you back on track.
+    </p>
+
+    <div class="error-buttons">
+      <a href="index.html" class="btn primary">Go Home</a>
+
+    </div>
+  </div>
+</section>
+
+<style>
+  * {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  background: linear-gradient(135deg, #0f0a05, #1e1200);
+  height: 100vh;
+}
+
+.error {
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+  text-align: center;
+  padding: 20px;
+}
+
+.error-content {
+  max-width: 520px;
+}
+
+.error h1 {
+  font-size: 120px;
+  color: #ff9800;
+  margin-bottom: 10px;
+}
+
+.error h2 {
+  font-size: 32px;
+  margin-bottom: 15px;
+}
+
+.error p {
+  font-size: 15px;
+  color: #ccc;
+  margin-bottom: 35px;
+  line-height: 1.6;
+}
+
+.error-buttons {
+  display: flex;
+  gap: 15px;
+  justify-content: center;
+}
+
+.btn {
+  padding: 14px 30px;
+  border-radius: 30px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.primary {
+  background: #ff9800;
+  color: #000;
+}
+
+.primary:hover {
+  background: #ffb347;
+}
+
+@media (max-width: 576px) {
+  .error h1 {
+    font-size: 90px;
+  }
+
+  .error h2 {
+    font-size: 24px;
+  }
+
+  .error p {
+    font-size: 14px;
+  }
+
+  .error-buttons {
+    flex-direction: column;
+  }
+
+  .btn {
+    width: 100%;
+    padding: 12px 0;
+  }
+}
+
+
+</style>
+
+</body>
+</html>
